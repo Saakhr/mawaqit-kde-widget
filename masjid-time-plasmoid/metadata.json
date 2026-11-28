@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPlugin": {
+        "Id": "org.masjidtime.widget",
+        "Name": "Masjid Prayer Times",
+        "Description": "Daily prayer times, Hijri date, and live Iqama countdown from Mawaqit",
+        "Category": "Date and Time",
+        "Icon": "clock",
+        "Version": "1.0",
+        "License": "MIT"
+    }
+}

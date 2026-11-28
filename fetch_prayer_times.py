@@ -1,0 +1,1 @@
+masjid-time-plasmoid/contents/scripts/fetch_prayer_times.py
